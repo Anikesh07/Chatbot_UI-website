@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern E-Commerce Demo</title>
+  <!-- Link the CSS file -->
+  <link rel="stylesheet" href="style2.css"/>
+</head>
+<body>
+  <!-- Header with logo, search, navigation, icons -->
+  <header>
+    <div class="logo">E-Shop</div>
+    <input type="search" placeholder="Search products..." class="search-box"/>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Categories</a>
+      <a href="#">Best Sellers</a>
+      <a href="#">Offers</a>
+    </nav>
+    <div class="icons">
+      <span class="icon-user">👤</span>
+      <span class="icon-cart">🛒</span>
+    </div>
+  </header>
+  <main class="container">
+    <!-- Sidebar with category filter -->
+    <aside class="sidebar">
+      <section>
+        <h3>Category</h3>
+        <select id="categoryFilter"></select>
+      </section>
+      <section>
+        <h3>Price</h3>
+        <select id="priceFilter">
+          <option value="">All Prices</option>
+          <option value="0-10">0-10</option>
+          <option value="10-50">10-50</option>
+          <option value="50-100">50-100</option>
+          <option value="100-100000">100+</option>
+        </select>
+      </section>
+      <section>
+        <h3>Best Sellers</h3>
+        <div id="bestSellers"></div>
+      </section>
+    </aside>
+    <!-- Main product grid -->
+    <section class="main-products">
+      <h1>All Products</h1>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+  </main>
+
+
+  <!-- Chatbot Floating Button and Window -->
+<div id="chatbotContainer">
+  <div id="chatbotBubble" onclick="toggleChatbot()">💬</div>
+  <div id="chatbotWindow">
+    <div id="chatbotHeader">AssistBot <span onclick="toggleChatbot()" style="float:right;cursor:pointer;">✖</span></div>
+    <div id="chatbotMessages"></div>
+    <input id="chatbotInput" type="text" placeholder="Type your message..." onkeydown="chatbotHandleInput(event)"/>
+  </div>
+</div>
+
+
+  <!-- Link the JS file -->
+  <script src="script2.js"></script>
+</body>
+</html>
